@@ -1,0 +1,74 @@
+CyberShield Phishing Detection Report
+==================================================
+
+Total Emails: 7
+Safe Emails: 4
+Suspicious Emails: 1
+High Risk Emails: 2
+
+Detailed Email Analysis
+==================================================
+
+Email ID: 1
+Sender: bank@example.com
+Subject: Account Update
+Risk Score: 0
+Status: SAFE
+Reasons:
+- No suspicious indicators found.
+
+Email ID: 2
+Sender: unknown@example.net
+Subject: URGENT PASSWORD
+Risk Score: 10
+Status: HIGH RISK
+Reasons:
+- Suspicious phrase: urgent
+- Suspicious phrase: verify your password
+- Suspicious phrase: account suspension
+- Suspicious phrase: immediately
+- Uses urgent language
+
+Email ID: 3
+Sender: offers@example.org
+Subject: You Won a Prize
+Risk Score: 2
+Status: SAFE
+Reasons:
+- Suspicious phrase: free prize
+
+Email ID: 4
+Sender: school@example.com
+Subject: Class Schedule
+Risk Score: 0
+Status: SAFE
+Reasons:
+- No suspicious indicators found.
+
+Email ID: 5
+Sender: security@example.net
+Subject: Verify Account
+Risk Score: 4
+Status: SUSPICIOUS
+Reasons:
+- Suspicious phrase: click here
+- Suspicious phrase: login details
+
+Email ID: 6
+Sender: friend@example.com
+Subject: Hello
+Risk Score: 0
+Status: SAFE
+Reasons:
+- No suspicious indicators found.
+
+Email ID: 7
+Sender: alert@example.org
+Subject: Payment Problem
+Risk Score: 8
+Status: HIGH RISK
+Reasons:
+- Suspicious phrase: update your billing
+- Suspicious phrase: payment failed
+- Suspicious phrase: immediately
+- Uses urgent language

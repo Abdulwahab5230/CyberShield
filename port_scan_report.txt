@@ -1,0 +1,16 @@
+CyberShield Port Scan Report
+========================================
+Target: 127.0.0.1
+Scan Date: 2026-11-30 12:46:30.665920
+
+Open Ports:
+80
+443
+
+Closed Ports:
+22
+3306
+8000
+8080
+
+Total Ports Checked: 6

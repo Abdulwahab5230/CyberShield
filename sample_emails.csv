@@ -1,0 +1,8 @@
+email_id,sender,subject,message
+1,bank@example.com,Account Update,Your monthly account statement is ready.
+2,unknown@example.net,URGENT PASSWORD,Verify your password immediately to avoid account suspension.
+3,offers@example.org,You Won a Prize,Congratulations! Claim your free prize now.
+4,school@example.com,Class Schedule,Your updated class schedule is available.
+5,security@example.net,Verify Account,Click here to verify your account and confirm your login details.
+6,friend@example.com,Hello,Hope you are doing well. See you tomorrow.
+7,alert@example.org,Payment Problem,Your payment failed. Update your billing information immediately.
